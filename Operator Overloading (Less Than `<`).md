@@ -25,7 +25,23 @@ To write a Python program that demonstrates **operator overloading** by overload
 ---
 
 ## 💻 Program
+```    def type(self):
+        print("fish")
+
+class Shark(Fish):
+	def type(self):
+	    print("shark")
+
+obj_goldfish=Fish()
+obj_hammerhead=Shark()
+
+obj_goldfish.type()
+obj_hammerhead.type()
+```
 
 ## Output
+<img width="641" height="357" alt="743307251-d17567a0-2309-4899-abcc-c7f65383d09d" src="https://github.com/user-attachments/assets/3be0d191-101a-4aaf-88a8-c80834c99d53" />
+
 
 ## Result
+The program executed successfully
