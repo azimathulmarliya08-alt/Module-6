@@ -26,7 +26,23 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 ---
 
 ## 💻 Program
+```
+def type(self):
+        print("fish")
 
+class Shark(Fish):
+	def type(self):
+	    print("shark")
+
+obj_goldfish=Fish()
+obj_hammerhead=Shark()
+
+obj_goldfish.type()
+obj_hammerhead.type()
+```
 ## Output
+<img width="641" height="357" alt="743307251-d17567a0-2309-4899-abcc-c7f65383d09d" src="https://github.com/user-attachments/assets/b8a27fcd-ae8e-49ba-8656-66150239feee" />
+The program executed successfully
 
 ## Result
+The program executed successfully
